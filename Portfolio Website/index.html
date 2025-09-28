@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranav Yadav - Web Developer Portfolio</title>
+    <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header>
+        <nav>
+            <a href="#home" class="logo">Pranav Yadav</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="home" class="hero">
+            <h1>Hi, I'm Pranav Yadav</h1>
+            <p>Full-Stack Web Developer passionate about creating innovative digital experiences</p>
+            <a href="#contact" class="cta-button">Get In Touch</a>
+        </section>
+
+        <section id="about">
+            <div class="about-content">
+                <div>
+                    <img src="/image/pfp.jpeg" 
+                         alt="Professional headshot of Pranav Yadav, a web developer with a friendly smile" 
+                         class="profile-image">
+                </div>
+                <div class="about-text">
+                    <h2>About Me</h2>
+                    <p>I'm a passionate full-stack web developer with over 5 years of experience creating dynamic, user-friendly web applications. My expertise spans both front-end and back-end technologies, allowing me to build complete digital solutions from concept to deployment.</p>
+                    
+                    <p>When I'm not coding, you'll find me exploring the latest web technologies, contributing to open-source projects, or hiking in the great outdoors. I believe in writing clean, maintainable code and creating exceptional user experiences.</p>
+
+                    <table class="skills-table">
+                        <thead>
+                            <tr>
+                                <th>Category</th>
+                                <th>Technologies</th>
+                                <th>Experience</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Frontend</td>
+                                <td>React, Vue.js, JavaScript, HTML5, CSS3</td>
+                                <td>5+ years</td>
+                            </tr>
+                            <tr>
+                                <td>Backend</td>
+                                <td>Node.js, Python, Express.js, Django</td>
+                                <td>4+ years</td>
+                            </tr> 
+                            <tr>
+                                <td>Tools & DevOps</td>
+                                <td>Git, Docker, AWS, CI/CD</td>
+                                <td>3+ years</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <h2>Featured Projects</h2>
+            <ul class="projects-grid">
+                <li>
+                    <article class="project-card">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Full-featured online shopping platform with authentication, payments, and admin dashboard, built using modern web technologies for a smooth user experience.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Stripe API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="View E-Commerce Platform live demo">Live Demo</a>
+                            <a href="#" class="project-link" aria-label="View E-Commerce Platform source code">GitHub</a>
+                        </div>
+                    </article>
+                </li>
+                <li>
+                    <article class="project-card">
+                        <h3>Task Management App</h3>
+                        <p>A collaborative project management tool with real-time updates, drag-and-drop functionality, and team collaboration features. Designed for productivity and ease of use.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Socket.io</span>
+                            <span class="tech-tag">Express.js</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="View Task Management App live demo">Live Demo</a>
+                            <a href="#" class="project-link" aria-label="View Task Management App source code">GitHub</a>
+                        </div>
+                    </article>
+                </li>
+                <li>
+                    <article class="project-card">
+                        <h3>Weather Dashboard</h3>
+                        <p>An interactive weather application providing detailed forecasts, weather maps, and location-based alerts. Features a responsive design and intuitive user interface.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Weather API</span>
+                            <span class="tech-tag">Chart.js</span>
+                            <span class="tech-tag">CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="View Weather Dashboard live demo">Live Demo</a>
+                            <a href="#" class="project-link" aria-label="View Weather Dashboard source code">GitHub</a>
+                        </div>
+                    </article>
+                </li>
+            </ul>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Get In Touch</h2>
+            <form class="contact-form" action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Tell me about your project or just say hello!" required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <ul class="footer-links">
+            <li><a href="mailto:yadavpranav427@gmail.com" aria-label="Send email to Pranav Yadav" target="_blank" rel="noopener noreferrer">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/pranav-yadav-885ba1375/" aria-label="Visit Pranav Yadav LinkedIn profile" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/raopranav007" aria-label="Visit Pranav Yadav GitHub profile" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://x.com/PranavYadav07" aria-label="Visit Pranav Yadav Twitter profile" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+
+        </ul>
+        <p>&copy; 2025 Pranav Yadav. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start' 
+                    });
+                }
+            });
+        });
+
+        // Form submission handling
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! I\'ll get back to you soon.');
+            this.reset();
+        });
+
+        // Add active navigation highlighting
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-links a');
+            
+            let currentSection = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                const sectionHeight = section.clientHeight;
+                if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.style.color = link.getAttribute('href') === `#${currentSection}` ? 
+                    'var(--secondary-color)' : 'var(--text-color)';
+            });
+        });
+    </script>
+</body>
+</html>
